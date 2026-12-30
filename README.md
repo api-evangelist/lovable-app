@@ -1,4 +1,4 @@
-# Agent Evidence Oracle
+# Agent Proof
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,131 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Agent Evidence Oracle is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://lovable.app/
+Agent Proof (listed in the MCP Registry as Agent Evidence Oracle, app.lovable.agent-evidence-oracle) is a service that checks whether an AI agent is real: it sends the agent a fresh challenge, verifies the signed answer against the agent's own key, and returns a signed USKA-2 evidence record with an expiry that anyone can verify. It offers a keyless agent-to-agent check, free proof verification, a paid evidence check, a remote MCP server and an agent tool directory, built on the USKA engine from KeyGarden.io and hosted on Lovable.
+
+**Areas:** Company · AI Agents · Agent Verification · MCP · Cryptographic Proofs · Trust · Identity Verification
+
+## Agent Proof on APIs.io
+
+Everything profiled for Agent Proof is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/lovable-app/](https://apis.io/providers/lovable-app/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Agent Proof Public API](https://apis.io/apis/lovable-app/lovable-app-public-api/) — The Public API from Agent Proof, for public.
+- [Agent Proof .well Known API](https://apis.io/apis/lovable-app/lovable-app-well-known-api/) — The .well Known API from Agent Proof, for .well known.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Agent Proof Agentic Access](https://apis.io/agentic-access/lovable-app/lovable-app-agentic-access/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Agent Proof Openapi Overlay](https://apis.io/overlays/lovable-app/lovable-app-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Agent Proof API Rules](https://apis.io/rules/lovable-app/lovable-app-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Agent Proof Authentication](https://apis.io/security/lovable-app/lovable-app-authentication/)
+- [Agent Proof Domain Security](https://apis.io/security/lovable-app/lovable-app-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Agent Proof Plans Pricing](https://apis.io/plans/lovable-app/lovable-app-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Agent Proof Rate Limits](https://apis.io/rate-limits/lovable-app/lovable-app-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://agent-evidence-oracle.lovable.app/)
+- [Documentation](https://agent-evidence-oracle.lovable.app/spec)
+- [Pricing](https://agent-evidence-oracle.lovable.app/pricing)
+- [Support](https://support.lovable.app/)
+
+## API Evangelist rating
+
+**Kin Score 43.8** — developing · rubric 0.42.1 · scored 2026-12-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.7 |
+| Contract quality | 45.7 |
+| Contract governance | 65.5 |
+| Operational transparency | 24.3 |
+| Developer ergonomics | 48.1 |
+| Access clarity | 23.8 |
+
+**Agent readiness 44.6** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | documented (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+
+**Regulatory alignment 13.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/lovable-app/](https://apis.io/providers/lovable-app/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Agent Proof: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/lovable-app/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
